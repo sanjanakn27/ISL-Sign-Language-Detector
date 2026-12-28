@@ -3,6 +3,6 @@ streamlit-webrtc
 opencv-python-headless==4.11.0.86
 mediapipe==0.10.21
 numpy==1.26.4
-scikit-learn
+scikit-learn==1.9.1
 joblib
 av
